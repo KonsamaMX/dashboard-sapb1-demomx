@@ -1,0 +1,1515 @@
+{
+  "pct_sin_stock_por_almacen": [
+    {
+      "whs_code": "01",
+      "total": 71,
+      "sin_stock": 6,
+      "pct_sin_stock": 8.45
+    },
+    {
+      "whs_code": "02",
+      "total": 71,
+      "sin_stock": 53,
+      "pct_sin_stock": 74.65
+    },
+    {
+      "whs_code": "03",
+      "total": 71,
+      "sin_stock": 71,
+      "pct_sin_stock": 100.0
+    },
+    {
+      "whs_code": "04",
+      "total": 71,
+      "sin_stock": 71,
+      "pct_sin_stock": 100.0
+    },
+    {
+      "whs_code": "05",
+      "total": 71,
+      "sin_stock": 70,
+      "pct_sin_stock": 98.59
+    }
+  ],
+  "articulos_sin_stock": [
+    {
+      "item_code": "I00013",
+      "item_name": "SDHC 64 GB Class 10",
+      "whs_code": "01",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00006",
+      "item_name": "Rainbow 1200 Laser Series",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "B10000",
+      "item_name": "Printer Label",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00012",
+      "item_name": "Cabinet for external HD",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00013",
+      "item_name": "1 TB disk for external HD",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00014",
+      "item_name": "Laptop case",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00001",
+      "item_name": "Portable Hard Disk 1TB",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00002",
+      "item_name": "Portable Hard Disk 2TB",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "E00001",
+      "item_name": "Secondhand Tablets",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00001",
+      "item_name": "Blu-Ray Disc 10-Pack",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00002",
+      "item_name": "Blu-Ray DL Disc 10-Pack",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00003",
+      "item_name": "USB Flashdrive 128GB",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00004",
+      "item_name": "USB Flashdrive 256GB",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00005",
+      "item_name": "J.B. Laptop Batteries X1 series",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00006",
+      "item_name": "J.B. Laptop Batteries X2 series",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00007",
+      "item_name": "Rainbow Printer 9.5 Inkjet Cartridge",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00008",
+      "item_name": "Rainbow Nuance Ink 6-Pack and Photo Paper Kit",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00009",
+      "item_name": "SLR PreciseShot PX1500",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00011",
+      "item_name": "KG USB Travel Hub",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00012",
+      "item_name": "KG PC-to-Mac Transfer Kit",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00013",
+      "item_name": "SDHC 64 GB Class 10",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029",
+      "item_name": "LeMon 4029 Printer",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029ACA",
+      "item_name": "LeMon 4029 Printer AC Adapter",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029APCD",
+      "item_name": "LeMon 4029 Printer AC Power Cord",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029D",
+      "item_name": "LeMon 4029 500 sheet paper drawer",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PH",
+      "item_name": "LeMon 4029 Printer Head",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PS",
+      "item_name": "LeMon 4029 Printer Power Supply",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029SB",
+      "item_name": "LeMon 4029 Printer System Board",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_BOM",
+      "item_name": "MRP_BOM",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child1",
+      "item_name": "MRP_Hijo1",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child2",
+      "item_name": "MRP_Hijo2",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_GranChild",
+      "item_name": "MRP_Nieto",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item1",
+      "item_name": "MRP_Articulo1",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item3",
+      "item_name": "MRP_Articulo3",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item4",
+      "item_name": "MRP_Articulo4",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item5",
+      "item_name": "MRP_Articulo5",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10001",
+      "item_name": "PC - 8x core, DDR 32GB, 2TB HDD",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10003",
+      "item_name": "PC Set 1",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20001",
+      "item_name": "4GB Memory Server",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20002",
+      "item_name": "32GB Memory Server",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20003",
+      "item_name": "External HD",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00001",
+      "item_name": "Papel Blanco para Impresora Tamaño A4",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00002",
+      "item_name": "Papel Reciclado para Impresora Tamaño A4",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "S10000",
+      "item_name": "Server Point 10000",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00001",
+      "item_name": "Tablet PC 64GB Negra",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00002",
+      "item_name": "Tablet PC 64GB Blanca",
+      "whs_code": "02",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00001",
+      "item_name": "J.B. Officeprint 1420",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00002",
+      "item_name": "J.B. Officeprint 1111",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00003",
+      "item_name": "J.B. Officeprint 1186",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00004",
+      "item_name": "Rainbow Color Printer 5.0",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00005",
+      "item_name": "Rainbow Color Printer 7.5",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00006",
+      "item_name": "Rainbow 1200 Laser Series",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "B10000",
+      "item_name": "Printer Label",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00001",
+      "item_name": "Motherboard BTX",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00002",
+      "item_name": "Motherboard MicroATX",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00003",
+      "item_name": "Quadcore CPU 3.4 GHz",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00004",
+      "item_name": "Tower Case with Power supply",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00005",
+      "item_name": "WLAN Card",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00006",
+      "item_name": "Gigabit Network Card",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00007",
+      "item_name": "Hard Disk 3TB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00008",
+      "item_name": "Computer Monitor 24\" HDMI",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00009",
+      "item_name": "Keyboard Comfort USB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00010",
+      "item_name": "Mouse USB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00011",
+      "item_name": "Memory DDR RAM 8GB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00012",
+      "item_name": "Cabinet for external HD",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00013",
+      "item_name": "1 TB disk for external HD",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00014",
+      "item_name": "Laptop case",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00001",
+      "item_name": "Portable Hard Disk 1TB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00002",
+      "item_name": "Portable Hard Disk 2TB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "E00001",
+      "item_name": "Secondhand Tablets",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00001",
+      "item_name": "Blu-Ray Disc 10-Pack",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00002",
+      "item_name": "Blu-Ray DL Disc 10-Pack",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00003",
+      "item_name": "USB Flashdrive 128GB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00004",
+      "item_name": "USB Flashdrive 256GB",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00005",
+      "item_name": "J.B. Laptop Batteries X1 series",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00006",
+      "item_name": "J.B. Laptop Batteries X2 series",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00007",
+      "item_name": "Rainbow Printer 9.5 Inkjet Cartridge",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00008",
+      "item_name": "Rainbow Nuance Ink 6-Pack and Photo Paper Kit",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00009",
+      "item_name": "SLR PreciseShot PX1500",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00011",
+      "item_name": "KG USB Travel Hub",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00012",
+      "item_name": "KG PC-to-Mac Transfer Kit",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00013",
+      "item_name": "SDHC 64 GB Class 10",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029",
+      "item_name": "LeMon 4029 Printer",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029ACA",
+      "item_name": "LeMon 4029 Printer AC Adapter",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029APCD",
+      "item_name": "LeMon 4029 Printer AC Power Cord",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029D",
+      "item_name": "LeMon 4029 500 sheet paper drawer",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029MC",
+      "item_name": "Memory Chip",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PH",
+      "item_name": "LeMon 4029 Printer Head",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PS",
+      "item_name": "LeMon 4029 Printer Power Supply",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029SB",
+      "item_name": "LeMon 4029 Printer System Board",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_BOM",
+      "item_name": "MRP_BOM",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child1",
+      "item_name": "MRP_Hijo1",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child2",
+      "item_name": "MRP_Hijo2",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_GranChild",
+      "item_name": "MRP_Nieto",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item1",
+      "item_name": "MRP_Articulo1",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item2",
+      "item_name": "MRP_Articulo2",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item3",
+      "item_name": "MRP_Articulo3",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item4",
+      "item_name": "MRP_Articulo4",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item5",
+      "item_name": "MRP_Articulo5",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10001",
+      "item_name": "PC - 8x core, DDR 32GB, 2TB HDD",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10003",
+      "item_name": "PC Set 1",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20001",
+      "item_name": "4GB Memory Server",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20002",
+      "item_name": "32GB Memory Server",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20003",
+      "item_name": "External HD",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00001",
+      "item_name": "Papel Blanco para Impresora Tamaño A4",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00002",
+      "item_name": "Papel Reciclado para Impresora Tamaño A4",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "S10000",
+      "item_name": "Server Point 10000",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00001",
+      "item_name": "Tablet PC 64GB Negra",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00002",
+      "item_name": "Tablet PC 64GB Blanca",
+      "whs_code": "03",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00001",
+      "item_name": "J.B. Officeprint 1420",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00002",
+      "item_name": "J.B. Officeprint 1111",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00003",
+      "item_name": "J.B. Officeprint 1186",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00004",
+      "item_name": "Rainbow Color Printer 5.0",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00005",
+      "item_name": "Rainbow Color Printer 7.5",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00006",
+      "item_name": "Rainbow 1200 Laser Series",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "B10000",
+      "item_name": "Printer Label",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00001",
+      "item_name": "Motherboard BTX",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00002",
+      "item_name": "Motherboard MicroATX",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00003",
+      "item_name": "Quadcore CPU 3.4 GHz",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00004",
+      "item_name": "Tower Case with Power supply",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00005",
+      "item_name": "WLAN Card",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00006",
+      "item_name": "Gigabit Network Card",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00007",
+      "item_name": "Hard Disk 3TB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00008",
+      "item_name": "Computer Monitor 24\" HDMI",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00009",
+      "item_name": "Keyboard Comfort USB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00010",
+      "item_name": "Mouse USB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00011",
+      "item_name": "Memory DDR RAM 8GB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00012",
+      "item_name": "Cabinet for external HD",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00013",
+      "item_name": "1 TB disk for external HD",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00014",
+      "item_name": "Laptop case",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00001",
+      "item_name": "Portable Hard Disk 1TB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00002",
+      "item_name": "Portable Hard Disk 2TB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "E00001",
+      "item_name": "Secondhand Tablets",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00001",
+      "item_name": "Blu-Ray Disc 10-Pack",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00002",
+      "item_name": "Blu-Ray DL Disc 10-Pack",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00003",
+      "item_name": "USB Flashdrive 128GB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00004",
+      "item_name": "USB Flashdrive 256GB",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00005",
+      "item_name": "J.B. Laptop Batteries X1 series",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00006",
+      "item_name": "J.B. Laptop Batteries X2 series",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00007",
+      "item_name": "Rainbow Printer 9.5 Inkjet Cartridge",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00008",
+      "item_name": "Rainbow Nuance Ink 6-Pack and Photo Paper Kit",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00009",
+      "item_name": "SLR PreciseShot PX1500",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00011",
+      "item_name": "KG USB Travel Hub",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00012",
+      "item_name": "KG PC-to-Mac Transfer Kit",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00013",
+      "item_name": "SDHC 64 GB Class 10",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029",
+      "item_name": "LeMon 4029 Printer",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029ACA",
+      "item_name": "LeMon 4029 Printer AC Adapter",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029APCD",
+      "item_name": "LeMon 4029 Printer AC Power Cord",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029D",
+      "item_name": "LeMon 4029 500 sheet paper drawer",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029MC",
+      "item_name": "Memory Chip",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PH",
+      "item_name": "LeMon 4029 Printer Head",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PS",
+      "item_name": "LeMon 4029 Printer Power Supply",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029SB",
+      "item_name": "LeMon 4029 Printer System Board",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_BOM",
+      "item_name": "MRP_BOM",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child1",
+      "item_name": "MRP_Hijo1",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child2",
+      "item_name": "MRP_Hijo2",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_GranChild",
+      "item_name": "MRP_Nieto",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item1",
+      "item_name": "MRP_Articulo1",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item2",
+      "item_name": "MRP_Articulo2",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item3",
+      "item_name": "MRP_Articulo3",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item4",
+      "item_name": "MRP_Articulo4",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item5",
+      "item_name": "MRP_Articulo5",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10001",
+      "item_name": "PC - 8x core, DDR 32GB, 2TB HDD",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10003",
+      "item_name": "PC Set 1",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20001",
+      "item_name": "4GB Memory Server",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20002",
+      "item_name": "32GB Memory Server",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20003",
+      "item_name": "External HD",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00001",
+      "item_name": "Papel Blanco para Impresora Tamaño A4",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00002",
+      "item_name": "Papel Reciclado para Impresora Tamaño A4",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "S10000",
+      "item_name": "Server Point 10000",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00001",
+      "item_name": "Tablet PC 64GB Negra",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00002",
+      "item_name": "Tablet PC 64GB Blanca",
+      "whs_code": "04",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00001",
+      "item_name": "J.B. Officeprint 1420",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00002",
+      "item_name": "J.B. Officeprint 1111",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00003",
+      "item_name": "J.B. Officeprint 1186",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00004",
+      "item_name": "Rainbow Color Printer 5.0",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00005",
+      "item_name": "Rainbow Color Printer 7.5",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "A00006",
+      "item_name": "Rainbow 1200 Laser Series",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "B10000",
+      "item_name": "Printer Label",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00001",
+      "item_name": "Motherboard BTX",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00002",
+      "item_name": "Motherboard MicroATX",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00003",
+      "item_name": "Quadcore CPU 3.4 GHz",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00004",
+      "item_name": "Tower Case with Power supply",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00005",
+      "item_name": "WLAN Card",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00006",
+      "item_name": "Gigabit Network Card",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00007",
+      "item_name": "Hard Disk 3TB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00008",
+      "item_name": "Computer Monitor 24\" HDMI",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00009",
+      "item_name": "Keyboard Comfort USB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00010",
+      "item_name": "Mouse USB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00011",
+      "item_name": "Memory DDR RAM 8GB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00012",
+      "item_name": "Cabinet for external HD",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00013",
+      "item_name": "1 TB disk for external HD",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "C00014",
+      "item_name": "Laptop case",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00001",
+      "item_name": "Portable Hard Disk 1TB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "D00002",
+      "item_name": "Portable Hard Disk 2TB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "E00001",
+      "item_name": "Secondhand Tablets",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00001",
+      "item_name": "Blu-Ray Disc 10-Pack",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00002",
+      "item_name": "Blu-Ray DL Disc 10-Pack",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00003",
+      "item_name": "USB Flashdrive 128GB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00004",
+      "item_name": "USB Flashdrive 256GB",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00005",
+      "item_name": "J.B. Laptop Batteries X1 series",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00006",
+      "item_name": "J.B. Laptop Batteries X2 series",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00007",
+      "item_name": "Rainbow Printer 9.5 Inkjet Cartridge",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00008",
+      "item_name": "Rainbow Nuance Ink 6-Pack and Photo Paper Kit",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00009",
+      "item_name": "SLR PreciseShot PX1500",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00011",
+      "item_name": "KG USB Travel Hub",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "I00012",
+      "item_name": "KG PC-to-Mac Transfer Kit",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029",
+      "item_name": "LeMon 4029 Printer",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029ACA",
+      "item_name": "LeMon 4029 Printer AC Adapter",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029APCD",
+      "item_name": "LeMon 4029 Printer AC Power Cord",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029D",
+      "item_name": "LeMon 4029 500 sheet paper drawer",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029MC",
+      "item_name": "Memory Chip",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PH",
+      "item_name": "LeMon 4029 Printer Head",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029PS",
+      "item_name": "LeMon 4029 Printer Power Supply",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "LM4029SB",
+      "item_name": "LeMon 4029 Printer System Board",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_BOM",
+      "item_name": "MRP_BOM",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child1",
+      "item_name": "MRP_Hijo1",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Child2",
+      "item_name": "MRP_Hijo2",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_GranChild",
+      "item_name": "MRP_Nieto",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item1",
+      "item_name": "MRP_Articulo1",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item2",
+      "item_name": "MRP_Articulo2",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item3",
+      "item_name": "MRP_Articulo3",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item4",
+      "item_name": "MRP_Articulo4",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "MRP_Item5",
+      "item_name": "MRP_Articulo5",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10001",
+      "item_name": "PC - 8x core, DDR 32GB, 2TB HDD",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10003",
+      "item_name": "PC Set 1",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20001",
+      "item_name": "4GB Memory Server",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20002",
+      "item_name": "32GB Memory Server",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "P20003",
+      "item_name": "External HD",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00001",
+      "item_name": "Papel Blanco para Impresora Tamaño A4",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "R00002",
+      "item_name": "Papel Reciclado para Impresora Tamaño A4",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "S10000",
+      "item_name": "Server Point 10000",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00001",
+      "item_name": "Tablet PC 64GB Negra",
+      "whs_code": "05",
+      "on_hand": 0.0
+    },
+    {
+      "item_code": "Z00002",
+      "item_name": "Tablet PC 64GB Blanca",
+      "whs_code": "05",
+      "on_hand": 0.0
+    }
+  ],
+  "total_combinaciones": 355,
+  "sin_stock": 271,
+  "pct_sin_stock": 76.34
+}

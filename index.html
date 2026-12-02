@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard SAP Business One - DemoMx</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+</head>
+<body>
+  <header class="page-header">
+    <h1>Dashboard SAP Business One - DemoMx</h1>
+    <p id="page-subtitle">Resumen | ¿Qué pedidos están pendientes por surtir y qué artículos están sin stock?</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Vistas del dashboard">
+    <button class="tab active" data-tab="resumen" role="tab" aria-selected="true">Resumen</button>
+    <button class="tab" data-tab="inventario" role="tab" aria-selected="false">Inventario</button>
+    <button class="tab" data-tab="que-pedir" role="tab" aria-selected="false">Qué pedir</button>
+  </nav>
+
+  <main class="container">
+    <section class="kpi-grid" aria-label="Indicadores clave">
+      <article class="kpi-card">
+        <div class="kpi-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M12 6v6l4 2"></path>
+          </svg>
+        </div>
+        <div class="kpi-value" id="kpi-monto">$0.00</div>
+        <div class="kpi-label">Monto pendiente por surtir</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M3 9h18M9 21V9"></path>
+          </svg>
+        </div>
+        <div class="kpi-value" id="kpi-pct">0.00%</div>
+        <div class="kpi-label">% sin stock por almacén</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+          </svg>
+        </div>
+        <div class="kpi-value" id="kpi-pedidos">0</div>
+        <div class="kpi-label">Pedidos abiertos</div>
+      </article>
+    </section>
+
+    <section id="resumen" class="tab-panel active" role="tabpanel">
+      <div class="grid-2">
+        <article class="card chart-card">
+          <h2>Ventas totales por Año</h2>
+          <div id="chart-ventas" class="chart"></div>
+        </article>
+        <article class="card chart-card">
+          <h2>Top 5 artículos pendientes por surtir.</h2>
+          <div id="chart-top5" class="chart"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="inventario" class="tab-panel" role="tabpanel">
+      <div class="grid-2">
+        <article class="card chart-card">
+          <h2>% sin stock por almacén</h2>
+          <div id="chart-almacen" class="chart"></div>
+        </article>
+        <article class="card table-card">
+          <h2>Artículos sin stock</h2>
+          <input type="text" id="buscar-sin-stock" class="table-search" placeholder="Buscar artículo o almacén..." />
+          <div class="table-scroll">
+            <table id="tabla-sin-stock">
+              <thead>
+                <tr>
+                  <th>ItemCode</th>
+                  <th>ItemName</th>
+                  <th>WhsCode</th>
+                  <th>OnHand</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="que-pedir" class="tab-panel" role="tabpanel">
+      <article class="card table-card wide">
+        <h2>Qué pedir | Artículos por monto pendiente</h2>
+        <div class="table-scroll">
+          <table id="tabla-que-pedir">
+            <thead>
+              <tr>
+                <th data-sort="item_code">ItemCode</th>
+                <th data-sort="item_name">ItemName</th>
+                <th data-sort="unidades_pendientes">Cantidad</th>
+                <th data-sort="monto_pendiente">Monto pendiente por surtir</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+            <tfoot>
+              <tr>
+                <th>Total</th>
+                <th></th>
+                <th id="total-cantidad">0</th>
+                <th id="total-monto">$0.00</th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Fuente: SAP Business One DemoMx | Datos demo de SAP, sin datos reales</p>
+    <p id="last-update">Última actualización: —</p>
+  </footer>
+
+  <div id="error-overlay" class="error-overlay hidden">
+    <p>No se pudieron cargar los datos. Última actualización: <span id="error-date">—</span></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

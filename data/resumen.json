@@ -1,0 +1,84 @@
+{
+  "monto_pendiente": 42341670.98,
+  "pedidos_abiertos": 61,
+  "unidades_pendientes": 1029,
+  "pct_sin_stock": 76.34,
+  "ventas_por_anio": [
+    {
+      "anio": 2010,
+      "ventas": 171015918.04
+    },
+    {
+      "anio": 2011,
+      "ventas": 277101398.99
+    },
+    {
+      "anio": 2012,
+      "ventas": 47031032.26
+    },
+    {
+      "anio": 2013,
+      "ventas": 61060003.21
+    },
+    {
+      "anio": 2014,
+      "ventas": 43611512.26
+    },
+    {
+      "anio": 2015,
+      "ventas": 22618193.25
+    },
+    {
+      "anio": 2016,
+      "ventas": 17380880.22
+    },
+    {
+      "anio": 2017,
+      "ventas": 29111951.27
+    },
+    {
+      "anio": 2018,
+      "ventas": 27071122.43
+    },
+    {
+      "anio": 2019,
+      "ventas": 26657652.72
+    },
+    {
+      "anio": 2020,
+      "ventas": 86891517.56
+    }
+  ],
+  "top_5": [
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "unidades_pendientes": 17,
+      "monto_pendiente": 6739841.85
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "unidades_pendientes": 27,
+      "monto_pendiente": 4651484.74
+    },
+    {
+      "item_code": "A00004",
+      "item_name": "Rainbow Color Printer 5.0",
+      "unidades_pendientes": 33,
+      "monto_pendiente": 4432723.68
+    },
+    {
+      "item_code": "C00001",
+      "item_name": "Motherboard BTX",
+      "unidades_pendientes": 32,
+      "monto_pendiente": 3745750.4
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "unidades_pendientes": 18,
+      "monto_pendiente": 3341196.72
+    }
+  ]
+}

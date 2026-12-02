@@ -1,0 +1,13 @@
+{
+  "generated_at": "2026-12-01T17:57:55.915113-06:00",
+  "fuente": "SAP Business One DemoMx",
+  "version": "1.0.0",
+  "validacion": {
+    "monto_pendiente": 42341670.98,
+    "pedidos_abiertos": 61,
+    "unidades_pendientes": 1029,
+    "pct_sin_stock": 76.34,
+    "total_combinaciones_oitw": 355,
+    "sin_stock_oitw": 271
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "items": [
+    {
+      "item_code": "P10002",
+      "item_name": "PC - 12x core, 64GB, 5 x 150GB SSD",
+      "unidades_pendientes": 17,
+      "monto_pendiente": 6739841.85
+    },
+    {
+      "item_code": "I00010",
+      "item_name": "SLR M-CAM 40C",
+      "unidades_pendientes": 27,
+      "monto_pendiente": 4651484.74
+    },
+    {
+      "item_code": "A00004",
+      "item_name": "Rainbow Color Printer 5.0",
+      "unidades_pendientes": 33,
+      "monto_pendiente": 4432723.68
+    },
+    {
+      "item_code": "C00001",
+      "item_name": "Motherboard BTX",
+      "unidades_pendientes": 32,
+      "monto_pendiente": 3745750.4
+    },
+    {
+      "item_code": "P10004",
+      "item_name": "PC Set 2",
+      "unidades_pendientes": 18,
+      "monto_pendiente": 3341196.72
+    },
+    {
+      "item_code": "P20001",
+      "item_name": "4GB Memory Server",
+      "unidades_pendientes": 28,
+      "monto_pendiente": 2299852.8
+    },
+    {
+      "item_code": "A00005",
+      "item_name": "Rainbow Color Printer 7.5",
+      "unidades_pendientes": 17,
+      "monto_pendiente": 1918929.47
+    },
+    {
+      "item_code": "C00007",
+      "item_name": "Hard Disk 3TB",
+      "unidades_pendientes": 10,
+      "monto_pendiente": 1918928.0
+    },
+    {
+      "item_code": "A00001",
+      "item_name": "J.B. Officeprint 1420",
+      "unidades_pendientes": 17,
+      "monto_pendiente": 1857523.73
+    },
+    {
+      "item_code": "C00008",
+      "item_name": "Computer Monitor 24\" HDMI",
+      "unidades_pendientes": 22,
+      "monto_pendiente": 1688657.96
+    },
+    {
+      "item_code": "A00002",
+      "item_name": "J.B. Officeprint 1111",
+      "unidades_pendientes": 26,
+      "monto_pendiente": 1542819.33
+    },
+    {
+      "item_code": "D00002",
+      "item_name": "Portable Hard Disk 2TB",
+      "unidades_pendientes": 87,
+      "monto_pendiente": 959882.0
+    },
+    {
+      "item_code": "C00012",
+      "item_name": "Cabinet for external HD",
+      "unidades_pendientes": 72,
+      "monto_pendiente": 874900.0
+    },
+    {
+      "item_code": "I00005",
+      "item_name": "J.B. Laptop Batteries X1 series",
+      "unidades_pendientes": 31,
+      "monto_pendiente": 832433.73
+    },
+    {
+      "item_code": "P20002",
+      "item_name": "32GB Memory Server",
+      "unidades_pendientes": 13,
+      "monto_pendiente": 612622.4
+    },
+    {
+      "item_code": "A00003",
+      "item_name": "J.B. Officeprint 1186",
+      "unidades_pendientes": 10,
+      "monto_pendiente": 575678.1
+    },
+    {
+      "item_code": "I00012",
+      "item_name": "KG PC-to-Mac Transfer Kit",
+      "unidades_pendientes": 39,
+      "monto_pendiente": 569919.12
+    },
+    {
+      "item_code": "D00001",
+      "item_name": "Portable Hard Disk 1TB",
+      "unidades_pendientes": 88,
+      "monto_pendiente": 493600.0
+    },
+    {
+      "item_code": "I00004",
+      "item_name": "USB Flashdrive 256GB",
+      "unidades_pendientes": 53,
+      "monto_pendiente": 437520.6
+    },
+    {
+      "item_code": "C00005",
+      "item_name": "WLAN Card",
+      "unidades_pendientes": 23,
+      "monto_pendiente": 396066.46
+    },
+    {
+      "item_code": "LM4029SB",
+      "item_name": "LeMon 4029 Printer System Board",
+      "unidades_pendientes": 11,
+      "monto_pendiente": 337730.47
+    },
+    {
+      "item_code": "C00003",
+      "item_name": "Quadcore CPU 3.4 GHz",
+      "unidades_pendientes": 7,
+      "monto_pendiente": 279396.11
+    },
+    {
+      "item_code": "C00011",
+      "item_name": "Memory DDR RAM 8GB",
+      "unidades_pendientes": 19,
+      "monto_pendiente": 276323.78
+    },
+    {
+      "item_code": "C00009",
+      "item_name": "Keyboard Comfort USB",
+      "unidades_pendientes": 41,
+      "monto_pendiente": 267117.84
+    },
+    {
+      "item_code": "C00013",
+      "item_name": "1 TB disk for external HD",
+      "unidades_pendientes": 48,
+      "monto_pendiente": 261120.0
+    },
+    {
+      "item_code": "LM4029MC",
+      "item_name": "Memory Chip",
+      "unidades_pendientes": 15,
+      "monto_pendiente": 201486.75
+    },
+    {
+      "item_code": "LM4029PS",
+      "item_name": "LeMon 4029 Printer Power Supply",
+      "unidades_pendientes": 14,
+      "monto_pendiente": 107461.2
+    },
+    {
+      "item_code": "C00006",
+      "item_name": "Gigabit Network Card",
+      "unidades_pendientes": 17,
+      "monto_pendiente": 92109.77
+    },
+    {
+      "item_code": "C00010",
+      "item_name": "Mouse USB",
+      "unidades_pendientes": 15,
+      "monto_pendiente": 92109.6
+    },
+    {
+      "item_code": "C00002",
+      "item_name": "Motherboard MicroATX",
+      "unidades_pendientes": 1,
+      "monto_pendiente": 92108.5
+    },
+    {
+      "item_code": "C00004",
+      "item_name": "Tower Case with Power supply",
+      "unidades_pendientes": 8,
+      "monto_pendiente": 91340.2
+    },
+    {
+      "item_code": "I00002",
+      "item_name": "Blu-Ray DL Disc 10-Pack",
+      "unidades_pendientes": 20,
+      "monto_pendiente": 87503.0
+    },
+    {
+      "item_code": "C00014",
+      "item_name": "Laptop case",
+      "unidades_pendientes": 21,
+      "monto_pendiente": 83160.0
+    },
+    {
+      "item_code": "LM4029D",
+      "item_name": "LeMon 4029 500 sheet paper drawer",
+      "unidades_pendientes": 6,
+      "monto_pendiente": 80594.28
+    },
+    {
+      "item_code": "LM4029PH",
+      "item_name": "LeMon 4029 Printer Head",
+      "unidades_pendientes": 8,
+      "monto_pendiente": 56800.92
+    },
+    {
+      "item_code": "LM4029APCD",
+      "item_name": "LeMon 4029 Printer AC Power Cord",
+      "unidades_pendientes": 14,
+      "monto_pendiente": 22643.74
+    },
+    {
+      "item_code": "I00001",
+      "item_name": "Blu-Ray Disc 10-Pack",
+      "unidades_pendientes": 11,
+      "monto_pendiente": 10247.61
+    },
+    {
+      "item_code": "I00007",
+      "item_name": "Rainbow Printer 9.5 Inkjet Cartridge",
+      "unidades_pendientes": 1,
+      "monto_pendiente": 8596.72
+    },
+    {
+      "item_code": "MRP_Item4",
+      "item_name": "MRP_Articulo4",
+      "unidades_pendientes": 26,
+      "monto_pendiente": 920.0
+    },
+    {
+      "item_code": "FLEPRLOCAL",
+      "item_name": "FLETE LOCAL",
+      "unidades_pendientes": 3,
+      "monto_pendiente": 900.0
+    },
+    {
+      "item_code": "MRP_Item2",
+      "item_name": "MRP_Articulo2",
+      "unidades_pendientes": 15,
+      "monto_pendiente": 476.0
+    },
+    {
+      "item_code": "MRP_Item3",
+      "item_name": "MRP_Articulo3",
+      "unidades_pendientes": 14,
+      "monto_pendiente": 472.0
+    },
+    {
+      "item_code": "MRP_BOM",
+      "item_name": "MRP_BOM",
+      "unidades_pendientes": 13,
+      "monto_pendiente": 325.0
+    },
+    {
+      "item_code": "MRP_Item5",
+      "item_name": "MRP_Articulo5",
+      "unidades_pendientes": 8,
+      "monto_pendiente": 320.0
+    },
+    {
+      "item_code": "MRP_Child1",
+      "item_name": "MRP_Hijo1",
+      "unidades_pendientes": 7,
+      "monto_pendiente": 62.0
+    },
+    {
+      "item_code": "MRP_GranChild",
+      "item_name": "MRP_Nieto",
+      "unidades_pendientes": 3,
+      "monto_pendiente": 14.4
+    }
+  ],
+  "total_monto_pendiente": 42341670.98,
+  "total_unidades_pendientes": 1029,
+  "total_lineas": 46
+}
