@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- XML DE EJEMPLO para probar cfdi_duplicados.py. No es un comprobante real. -->
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" Version="4.0" Serie="A" Folio="103" Fecha="2026-12-11T15:30:00" Total="580.00" Moneda="MXN" TipoDeComprobante="I">
+  <cfdi:Emisor Rfc="AAA010101AAA" Nombre="Proveedor Ejemplo SA"/>
+  <cfdi:Receptor Rfc="XAXX010101000" Nombre="Publico en General"/>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" UUID="33333333-3333-3333-3333-333333333333"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

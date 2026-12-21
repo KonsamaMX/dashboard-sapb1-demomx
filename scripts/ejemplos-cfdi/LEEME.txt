@@ -1,0 +1,12 @@
+XML de ejemplo para probar cfdi_duplicados.py
+No son comprobantes reales; los RFC y UUID son ficticios.
+
+Cómo probarlo (desde la raíz del repo):
+   python3 scripts/cfdi_duplicados.py scripts/ejemplos-cfdi
+
+Resultado esperado:
+- Archivos CFDI leídos: 5
+- Comprobantes con UUID duplicado: 2  (factura-101 y su copia)
+- Comprobantes con posible duplicado: 2  (factura-102 y factura-103)
+- La factura-104 no se marca: es única.
+- Se genera cfdi_duplicados.csv con el detalle.
